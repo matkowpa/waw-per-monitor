@@ -754,5 +754,19 @@
    1430,
    1442
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "price_usd": 1342,
+  "price_pln": 5546,
+  "kurs": 4.1325,
+  "source": "https://www.momondo.com.au/flights/warsaw/perth",
+  "title": "$1,342 Cheap Flights from Warsaw to Perth in 2026/27 | momondo",
+  "n_cen_w_wyniku": 2,
+  "wszystkie_ceny_usd": [
+   1342,
+   1430,
+   1442
+  ]
  }
 ]
