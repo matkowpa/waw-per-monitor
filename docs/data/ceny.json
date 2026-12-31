@@ -1042,5 +1042,20 @@
    1430,
    1432
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "price_usd": 1006,
+  "price_pln": 4213,
+  "kurs": 4.1874,
+  "source": "https://www.cheapflights.com/flights/Delta-Warsaw-WAW.DL.ksp",
+  "title": "$343+ Delta Flights to Warsaw Frederic Chopin Airport on Cheapflights",
+  "n_cen_w_wyniku": 1,
+  "wszystkie_ceny_usd": [
+   1006,
+   1342,
+   1430,
+   1432
+  ]
  }
 ]
